@@ -52,5 +52,5 @@ def removeall(path):
 def rmgeneric(path, __func__):
 	try:
 		__func__(path)
-	except OSError, (errno, strerror):
+	except OSError as e:
 		pass
